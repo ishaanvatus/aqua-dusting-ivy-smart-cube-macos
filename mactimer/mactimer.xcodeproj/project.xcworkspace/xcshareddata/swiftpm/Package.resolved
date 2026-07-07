@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "cryptoswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/krzyzanowskim/CryptoSwift.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "044dd7436914b5f3bb7267ef2685b13476e1bfab"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3FD0222A2ED55B6200C16188 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD022292ED55B6200C16188 /* AppDelegate.swift */; };
+		3FD0222C2ED55B6200C16188 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0222B2ED55B6200C16188 /* ViewController.swift */; };
+		3FD0222E2ED55B6300C16188 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FD0222D2ED55B6300C16188 /* Assets.xcassets */; };
+		3FD022312ED55B6300C16188 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3FD0222F2ED55B6300C16188 /* Main.storyboard */; };
+		3FD022392ED55C5500C16188 /* cubeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD022382ED55C5500C16188 /* cubeView.swift */; };
+		3FD0223B2ED55CA100C16188 /* session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0223A2ED55CA100C16188 /* session.swift */; };
+		3FD0223D2ED55D0A00C16188 /* bluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD0223C2ED55D0A00C16188 /* bluetoothManager.swift */; };
+		3FD022402ED55D3000C16188 /* CryptoSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3FD0223F2ED55D3000C16188 /* CryptoSwift */; };
+		3FD022422ED56B2D00C16188 /* MyWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD022412ED56B2D00C16188 /* MyWindowController.swift */; };
+		3FD022442ED58EBE00C16188 /* statisticsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD022432ED58EBE00C16188 /* statisticsViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3FD022262ED55B6200C16188 /* mactimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mactimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FD022292ED55B6200C16188 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3FD0222B2ED55B6200C16188 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		3FD0222D2ED55B6300C16188 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3FD022302ED55B6300C16188 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3FD022322ED55B6300C16188 /* mactimer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = mactimer.entitlements; sourceTree = "<group>"; };
+		3FD022382ED55C5500C16188 /* cubeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cubeView.swift; sourceTree = "<group>"; };
+		3FD0223A2ED55CA100C16188 /* session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = session.swift; sourceTree = "<group>"; };
+		3FD0223C2ED55D0A00C16188 /* bluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bluetoothManager.swift; sourceTree = "<group>"; };
+		3FD022412ED56B2D00C16188 /* MyWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWindowController.swift; sourceTree = "<group>"; };
+		3FD022432ED58EBE00C16188 /* statisticsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = statisticsViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FD022232ED55B6200C16188 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FD022402ED55D3000C16188 /* CryptoSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3FD0221D2ED55B6200C16188 = {
+			isa = PBXGroup;
+			children = (
+				3FD022432ED58EBE00C16188 /* statisticsViewController.swift */,
+				3FD022282ED55B6200C16188 /* mactimer */,
+				3FD022272ED55B6200C16188 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FD022272ED55B6200C16188 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FD022262ED55B6200C16188 /* mactimer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FD022282ED55B6200C16188 /* mactimer */ = {
+			isa = PBXGroup;
+			children = (
+				3FD022292ED55B6200C16188 /* AppDelegate.swift */,
+				3FD0222B2ED55B6200C16188 /* ViewController.swift */,
+				3FD0223C2ED55D0A00C16188 /* bluetoothManager.swift */,
+				3FD0222D2ED55B6300C16188 /* Assets.xcassets */,
+				3FD0222F2ED55B6300C16188 /* Main.storyboard */,
+				3FD022412ED56B2D00C16188 /* MyWindowController.swift */,
+				3FD022382ED55C5500C16188 /* cubeView.swift */,
+				3FD0223A2ED55CA100C16188 /* session.swift */,
+				3FD022322ED55B6300C16188 /* mactimer.entitlements */,
+			);
+			path = mactimer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FD022252ED55B6200C16188 /* mactimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FD022352ED55B6300C16188 /* Build configuration list for PBXNativeTarget "mactimer" */;
+			buildPhases = (
+				3FD022222ED55B6200C16188 /* Sources */,
+				3FD022232ED55B6200C16188 /* Frameworks */,
+				3FD022242ED55B6200C16188 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = mactimer;
+			packageProductDependencies = (
+				3FD0223F2ED55D3000C16188 /* CryptoSwift */,
+			);
+			productName = mactimer;
+			productReference = 3FD022262ED55B6200C16188 /* mactimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3FD0221E2ED55B6200C16188 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3FD022252ED55B6200C16188 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 3FD022212ED55B6200C16188 /* Build configuration list for PBXProject "mactimer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3FD0221D2ED55B6200C16188;
+			packageReferences = (
+				3FD0223E2ED55D3000C16188 /* XCRemoteSwiftPackageReference "CryptoSwift" */,
+			);
+			productRefGroup = 3FD022272ED55B6200C16188 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3FD022252ED55B6200C16188 /* mactimer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FD022242ED55B6200C16188 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FD0222E2ED55B6300C16188 /* Assets.xcassets in Resources */,
+				3FD022312ED55B6300C16188 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3FD022222ED55B6200C16188 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FD0223B2ED55CA100C16188 /* session.swift in Sources */,
+				3FD022442ED58EBE00C16188 /* statisticsViewController.swift in Sources */,
+				3FD0222C2ED55B6200C16188 /* ViewController.swift in Sources */,
+				3FD022392ED55C5500C16188 /* cubeView.swift in Sources */,
+				3FD022422ED56B2D00C16188 /* MyWindowController.swift in Sources */,
+				3FD0223D2ED55D0A00C16188 /* bluetoothManager.swift in Sources */,
+				3FD0222A2ED55B6200C16188 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		3FD0222F2ED55B6300C16188 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3FD022302ED55B6300C16188 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3FD022332ED55B6300C16188 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3FD022342ED55B6300C16188 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		3FD022362ED55B6300C16188 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mactimer/mactimer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MIT.mactimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3FD022372ED55B6300C16188 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mactimer/mactimer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MIT.mactimer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FD022212ED55B6200C16188 /* Build configuration list for PBXProject "mactimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FD022332ED55B6300C16188 /* Debug */,
+				3FD022342ED55B6300C16188 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FD022352ED55B6300C16188 /* Build configuration list for PBXNativeTarget "mactimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FD022362ED55B6300C16188 /* Debug */,
+				3FD022372ED55B6300C16188 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3FD0223E2ED55D3000C16188 /* XCRemoteSwiftPackageReference "CryptoSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krzyzanowskim/CryptoSwift.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3FD0223F2ED55D3000C16188 /* CryptoSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3FD0223E2ED55D3000C16188 /* XCRemoteSwiftPackageReference "CryptoSwift" */;
+			productName = CryptoSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3FD0221E2ED55B6200C16188 /* Project object */;
+}
